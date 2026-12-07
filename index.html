@@ -58,12 +58,16 @@ h1 em{font-style:italic;color:var(--wine)}
 .lic .guil{position:absolute;inset:0;opacity:.5;background-image:var(--guil);background-size:100% 100%}
 .lic .micro{position:absolute;left:0;right:0;font:500 .2em 'IBM Plex Mono';letter-spacing:.12em;color:rgba(122,46,69,.45);white-space:nowrap;overflow:hidden}
 .lic .hd{position:absolute;left:.9em;right:.9em;top:.6em;display:flex;align-items:center;gap:.55em}
-.lic .crest{width:1.55em;height:1.55em;flex:none;border-radius:50%;background:radial-gradient(circle at 35% 30%,#a24563,#6a2238);display:grid;place-items:center;color:#f3d6a0;font-size:.95em;box-shadow:0 0 0 .06em #c9a46a}
+.lic .crest{width:1.55em;height:1.55em;flex:none;border-radius:50%;background:radial-gradient(circle at 35% 30%,#a24563,#6a2238);display:grid;place-items:center;color:#f3d6a0;box-shadow:0 0 0 .06em #c9a46a}
+.hi{width:.95em;height:.95em;vertical-align:-.13em;fill:currentColor;color:var(--wine)}
+.lic .micro .hi{width:1em;height:1em;color:rgba(122,46,69,.5)}
+.lic .oval .hi{width:.9em;height:.9em}
+.lic .crest .hi{width:.95em;height:.95em;color:#f3d6a0;vertical-align:0}
 .lic .ttl small{display:block;font:500 .32em 'IBM Plex Mono';letter-spacing:.3em;color:#8d6b55}
 .lic .ttl b{display:block;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:.95em;letter-spacing:.1em;color:var(--wine);line-height:1.1}
 .lic .ar{margin-left:auto;text-align:right;font-family:'Amiri',serif;font-size:.62em;line-height:1.15;color:var(--wine)}
 .lic .ar small{display:block;font-size:.65em;color:#8d6b55}
-.lic .oval{flex:none;width:5em;height:2.9em;border-radius:50%;border:.06em solid var(--wine);display:grid;place-items:center;font:600 .42em 'Jost';color:var(--wine);letter-spacing:.05em}
+.lic .oval{flex:none;width:5em;height:2.9em;border-radius:50%;border:.06em solid var(--wine);display:flex;align-items:center;justify-content:center;gap:.35em;font:600 .42em 'Jost';color:var(--wine);letter-spacing:.05em}
 .lic .stripe{position:absolute;left:0;right:0;top:2.35em;height:.16em;background:linear-gradient(90deg,var(--wine) 0 40%,var(--gold) 40% 70%,var(--blush) 70%)}
 .lic .ph{position:absolute;left:.9em;top:2.85em;width:4.25em;height:5.3em;border-radius:.22em;overflow:hidden;background:linear-gradient(#eef1f3,#d9e0e5);box-shadow:0 0 0 .05em rgba(0,0,0,.08)}
 .lic .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center bottom;image-rendering:pixelated}
@@ -73,14 +77,19 @@ h1 em{font-style:italic;color:var(--wine)}
 .lic .fd small{display:block;font:500 .28em 'IBM Plex Mono';letter-spacing:.14em;text-transform:uppercase;color:#9c8187}
 .lic .fd b{display:block;font:500 .46em 'Jost';letter-spacing:.03em;margin-top:.1em;color:#24181d;line-height:1.2}
 .lic .fd.w{grid-column:1/-1}
+.lic .fd b.cats{display:flex;gap:.3em;margin-top:.2em}
+.lic .cats i{display:grid;place-items:center;width:1.55em;height:1.55em;border-radius:.3em;background:var(--wine);color:#fff}
+.lic .cats svg,.lic.back .cat svg{fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.lic .cats svg{width:1em;height:1em}
+.lic.back .cat svg{width:1.05em;height:1.05em}
 .lic .chip{position:absolute;right:1em;top:3em;width:2.4em;height:1.85em;border-radius:.3em;background:linear-gradient(135deg,#e9cf8e,#c49a4c 45%,#f2dca0 70%,#b88a3e);box-shadow:inset 0 0 0 .04em rgba(90,60,20,.45)}
 .lic .chip::before{content:'';position:absolute;inset:.3em .55em;border:.04em solid rgba(90,60,20,.5);border-radius:.15em}
 .lic .chip::after{content:'';position:absolute;left:0;right:0;top:50%;height:.04em;background:rgba(90,60,20,.5)}
 .lic .ghostp{position:absolute;right:1.1em;top:5.25em;width:2.1em;height:2.6em;overflow:hidden;opacity:.28;filter:grayscale(1)}
 .lic .ghostp img{width:100%;height:100%;object-fit:cover;image-rendering:pixelated}
+.lic .holo .hi{position:absolute;inset:0;margin:auto;width:.75em;height:.75em;color:#fff}
 .lic .holo{position:absolute;left:3.85em;top:6.95em;width:1.6em;height:1.6em;border-radius:50%;opacity:.7;
   background:conic-gradient(from 20deg,#f2b8c6,#c9c3f0,#b9e3ea,#f2e2b4,#f2b8c6);-webkit-mask:radial-gradient(circle,#000 58%,transparent 60%);mask:radial-gradient(circle,#000 58%,transparent 60%)}
-.lic .holo::after{content:'♥';position:absolute;inset:0;display:grid;place-items:center;font-size:.75em;color:#fff}
 .lic .isig{position:absolute;right:.9em;bottom:2.3em;width:5.6em;text-align:center}
 .lic .isig img{width:100%;height:1.45em;object-fit:contain;display:block}
 .lic .sigtxt{display:block;height:1.45em;line-height:1.5em;font:italic 600 1.15em 'Cormorant Garamond',serif;color:#2a1d22}
@@ -3478,25 +3487,34 @@ const b64d = t => JSON.parse(decodeURIComponent(escape(atob(t.replace(/-/g, '+')
 const baseUrl = () => (CONFIG.BASE_URL || location.href.split('#')[0]);
 const dossierUrl = p => baseUrl() + '#/d/' + b64e(p);
 setQR(baseUrl());
+const ICONS = {
+  OT: '<path d="M7 18a4 4 0 0 1-.6-7.95A5.5 5.5 0 0 1 17 8.6a4.5 4.5 0 0 1 .6 9.4H7z"/>',
+  HG: '<circle cx="8" cy="6.5" r="2.4"/><circle cx="16" cy="6.5" r="2.4"/><path d="M3 20v-3a4 4 0 0 1 4-4h2M21 20v-3a4 4 0 0 0-4-4h-2M8.5 16.5c1 1.1 2.2 1.7 3.5 1.7s2.5-.6 3.5-1.7"/>',
+  MS: '<circle cx="12" cy="12" r="3.8"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3 7 7M17 17l1.7 1.7M5.3 18.7 7 17M17 7l1.7-1.7"/>',
+  LV: '<path d="M12 20.2S4.8 15.9 4.8 10a3.9 3.9 0 0 1 7.2-2.1A3.9 3.9 0 0 1 19.2 10c0 5.9-7.2 10.2-7.2 10.2z"/>',
+  CH: '<rect x="5" y="4.5" width="14" height="15" rx="1.8"/><path d="M5 9.5h14M5 14.5h14M12 4.5v15"/>'
+};
+const HEART = '<svg class="hi" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.2S4.8 15.9 4.8 10a3.9 3.9 0 0 1 7.2-2.1A3.9 3.9 0 0 1 19.2 10c0 5.9-7.2 10.2-7.2 10.2z"/></svg>';
+const ico = k => `<svg viewBox="0 0 24 24" aria-hidden="true">${ICONS[k]}</svg>`;
 const TERMS = ['The holder may overthink, but must say it out loud, never hide it.', "The holder must never make his fears the issuer's burden.",
-  'On tired or quiet days, one small "I\'m here" from the issuer is enough.', 'Every "ok" from the issuer is to be read as "ok ♥".',
+  'On tired or quiet days, one small "I\'m here" from the issuer is enough.', 'Every "ok" from the issuer is to be read as "ok {heart}".',
   'New colleagues, however good-looking, change nothing. She chose him.', 'Low energy is not low love. The holder must remember this.',
   'The holder must remember, every single day, that she chose him.', 'This licence is renewed for life on the wedding day.'];
 function cardHTML(sig) {
   const now = LIC.date ? new Date(LIC.date) : new Date(), d = now.toLocaleDateString('en-GB', { day: '2-digit', month: '2-digit', year: 'numeric' }).replace(/\//g, '.');
-  const micro = 'HIDAYA ♥ AYMAN · '.repeat(20);
-  const cats = [['OT', 'Overthinking, mild', 'today', 'wedding day', '01'], ['HG', 'Hugs', 'today', '∞', '02'], ['MS', 'Sbah lkhir, Hidaya', 'today', '∞', '03'], ['LV', 'Loving Hidaya', 'day one', 'for life', '—']]
-    .concat(chocolate ? [['CH', 'Chocolate delivery', 'today', '∞', '04']] : []);
+  const micro = Array(26).fill(`HIDAYA ${HEART} AYMAN`).join(' · ');
+  const cats = [['OT', 'Overthinking, mild', 'today', 'wedding day', '01'], ['HG', 'Hugs', 'today', 'forever', '02'], ['MS', 'Sbah lkhir, Hidaya', 'today', 'forever', '03'], ['LV', 'Loving Hidaya', 'day one', 'for life', '—']]
+    .concat(chocolate ? [['CH', 'Chocolate delivery', 'today', 'forever', '04']] : []);
   return {
     front: `<div class="lic"><div class="guil"></div><div class="micro" style="top:18.6%">${micro}</div>
-      <div class="hd"><div class="crest">♥</div><div class="ttl"><small>ROYAUME DU CŒUR</small><b>PERMIS D'AMOUR</b></div><div class="ar">رخصة الحب<small>مملكة القلب</small></div><div class="oval">H♥A</div></div>
+      <div class="hd"><div class="crest">${HEART}</div><div class="ttl"><small>ROYAUME DU CŒUR</small><b>PERMIS D'AMOUR</b></div><div class="ar">رخصة الحب<small>مملكة القلب</small></div><div class="oval">H ${HEART} A</div></div>
       <div class="stripe"></div>
-      <div class="ph"><img src="${boyImg}" alt=""></div><div class="holo"></div>
+      <div class="ph"><img src="${boyImg}" alt=""></div><div class="holo">${HEART}</div>
       <div class="hsig">Ayman<small>holder</small></div>
       <div class="fields">
         <div class="fd"><small>1 · holder</small><b>AYMAN</b></div><div class="fd"><small>2 · date of birth</small><b>07.04.2000</b></div>
-        <div class="fd"><small>3 · licence nº</small><b>HA-${LIC.id}-♥</b></div><div class="fd"><small>4 · issued</small><b>${d}</b></div>
-        <div class="fd"><small>5 · valid</small><b>Forever ♥</b></div><div class="fd"><small>6 · authority</small><b>HIDAYA</b></div>
+        <div class="fd"><small>3 · licence nº</small><b>HA-${LIC.id}-${HEART}</b></div><div class="fd"><small>4 · issued</small><b>${d}</b></div>
+        <div class="fd"><small>5 · valid</small><b>Forever ${HEART}</b></div><div class="fd"><small>6 · authority</small><b>HIDAYA</b></div>
         <div class="fd"><small>7 · categories</small><b>${cats.map(c => c[0]).join(' · ')}</b></div><div class="fd"><small>8 · condition</small><b>Needs "I\'m here" on tired days</b></div>
       </div>
       <div class="chip"></div><div class="ghostp"><img src="${boyImg}" alt=""></div>
@@ -3524,7 +3542,7 @@ function sheetHTML(c) {
         <div class="sh"><span>Permis d'amour</span><span>Dossier nº ${LIC.id}</span></div>
         <h3>Love licence</h3><div class="st">official copy · cut along the dotted lines</div>
         <div class="cut">${c.front}</div><div class="cut">${c.back}</div>
-        <div class="terms"><h4>Terms of the licence</h4><ol>${TERMS.map(t => `<li>${esc(t)}</li>`).join('')}</ol></div>
+        <div class="terms"><h4>Terms of the licence</h4><ol>${TERMS.map(t => `<li>${esc(t).replace('{heart}', HEART)}</li>`).join('')}</ol></div>
         <div class="letter">Hidaya, thank you for your patience with the loudest part of me. I'll spend my life making it worth it.<b>— Ayman</b></div>
       </div>`;
 }
@@ -3562,7 +3580,7 @@ const saveOne = r => { try { localStorage.setItem(DB_KEY, JSON.stringify(r)); } 
 function buildDossier(sig, payload) {
   return { id: LIC.id, number: 'HA-' + LIC.id, title: "Permis d'amour", holder: { name: 'Ayman', dateOfBirth: '2000-04-07' }, issuedBy: 'Hidaya', createdAt: LIC.date, valid: 'forever',
     categories: [['OT', 'Overthinking, mild', 'wedding day'], ['HG', 'Hugs', 'forever'], ['MS', 'Sbah lkhir, Hidaya', 'forever'], ['LV', 'Loving Hidaya', 'for life']].concat(chocolate ? [['CH', 'Chocolate delivery', 'forever']] : []).map(c => ({ code: c[0], name: c[1], until: c[2] })),
-    condition: 'Needs "I\'m here" on tired days', exam: answers.slice(), chocolateOwed: chocolate, terms: TERMS, payload, qrUrl: dossierUrl(payload), issuerSignaturePng: sig };
+    condition: 'Needs "I\'m here" on tired days', exam: answers.slice(), chocolateOwed: chocolate, terms: TERMS.map(t => t.replace('{heart}', '<3')), payload, qrUrl: dossierUrl(payload), issuerSignaturePng: sig };
 }
 addEventListener('hashchange', () => location.reload());
 (() => { const h = location.hash, m = h.match(/^#\/d\/(.+)$/); if (m) return detail(m[1]); intro(); })();
